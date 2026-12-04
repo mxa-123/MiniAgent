@@ -75,7 +75,7 @@ VIAddVersionKey "FileDescription" "MiniAgent for Win7 / Win8.1 (32-bit)"
   FileWrite $0 'cd /d "$INSTDIR"$\r$\n'
   FileWrite $0 'set "TCL_LIBRARY=$INSTDIR\python\tcl\tcl8.6"$\r$\n'
   FileWrite $0 'set "TK_LIBRARY=$INSTDIR\python\tcl\tk8.6"$\r$\n'
-  FileWrite $0 '"$INSTDIR\python\python.exe" "$INSTDIR\tests\win7_selfcheck.py"$\r$\n'
+  FileWrite $0 '"$INSTDIR\python\python.exe" "$INSTDIR\win7_selfcheck.py"$\r$\n'
   FileWrite $0 'echo.$\r$\n'
   FileWrite $0 'pause$\r$\n'
   FileClose $0
@@ -102,6 +102,8 @@ Section "MiniAgent" SecMain
   File "${MINIAGENT_STAGE}\tests\*.py"
 
   SetOutPath "$INSTDIR"
+  ; self-check script at root (also kept under tests\ for source layout)
+  File "${MINIAGENT_STAGE}\tests\win7_selfcheck.py"
   ; launchers
   !insertmacro WRITE_LAUNCHER "$INSTDIR\MiniAgent.bat"
   !insertmacro WRITE_CLI_LAUNCHER "$INSTDIR\MiniAgent-CLI.bat"
