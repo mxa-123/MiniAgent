@@ -99,7 +99,7 @@ Section "MiniAgent" SecMain
   SetOutPath "$INSTDIR\skills"
   File "${MINIAGENT_STAGE}\skills\*.*"
   SetOutPath "$INSTDIR\tests"
-  File /r "${MINIAGENT_STAGE}\tests\*.*"
+  File "${MINIAGENT_STAGE}\tests\*.py"
 
   SetOutPath "$INSTDIR"
   ; launchers
