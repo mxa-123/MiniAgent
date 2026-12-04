@@ -73,8 +73,29 @@
 **想用网页版或命令行？**
 `run_web.bat` 开浏览器界面，`run_cli.bat` 开命令行。两者都保留着，功能没变。
 
-**Windows 7 能用这个安装包吗？不能。**
-本机的 Python 是 3.14 64 位，PyInstaller 6.x 打出来的程序**只支持 64 位 Windows 8 / 10 / 11**，不支持 Win7，也不支持 32 位系统。Win7 请按下面的「Windows 7 说明」用源码方式跑。
+**Windows 7 能用这个安装包吗？能。**
+用专门的 **`MiniAgent-Win7-32位安装包.exe`**（见下面「Windows 7 说明」），一个包通吃 Win7 / Win8.1 的 32 位和 64 位系统。旧的 `MiniAgent-安装包.exe` 才是 64 位 Win8+/Win10/Win11 专用。
+
+### 怎么下载（给 B 站观众）
+
+打开 <https://github.com/mxa-123/MiniAgent/releases> → 进最新一条 **v0.1.0-win7-x86** → 点 **Assets** 展开 → 下载 **`MiniAgent-Win7-32.exe`**。
+
+**不要点绿色的「Code」→「Download ZIP」**。那是源码压缩包，里面没有 exe，也不会自动安装。
+
+### 怎么安装
+
+1. 双击下载好的 `MiniAgent-Win7-32.exe`
+2. 一路 Next（不需要管理员权限，不弹 UAC）
+3. 装完桌面出现 `MiniAgent` 图标，双击打开
+
+### 怎么用
+
+- 打开后顶上选模型：有 API Key 就填服务商的 Key；没有就选「本地免费模型」（需先装 Ollama）或「先试试看」
+- 底部输入框打字回车，工具调用会翻译成人话显示
+- 左栏可切会话、看插件、看执行轨迹、开开机自启
+- 命令行入口：开始菜单 → MiniAgent → `MiniAgent-CLI`，加 `-y` 可无人值守
+
+> 若下载后浏览器/系统提示「Windows 保护了你的电脑」：这是未签名安装包，点「更多信息」→「仍要运行」。安装包已在本机 Win7 虚拟机实测通过。
 
 ---
 
